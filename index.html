@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Jasmin - Restaurant Tunisien Gastronomique</title>
+    <meta name="description" content="Restaurant gastronomique tunisien. Cuisine traditionnelle et moderne, certifié Halel.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>LE JASMIN</h1>
+                    <p>RESTAURANT TUNISIEN</p>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#accueil" class="active">ACCUEIL</a></li>
+                    <li><a href="#reservation">RÉSERVATION</a></li>
+                    <li><a href="#menu">MENU</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-controls">
+                <div class="halel-indicator" id="halelToggle">
+                    <i class="fas fa-star"></i>
+                    <span>Halel</span>
+                </div>
+                
+                <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="accueil">
+        <div class="container hero-content">
+            <h2>L'ART CULINAIRE TUNISIEN RÉINVENTÉ</h2>
+            <p>Découvrez une expérience gastronomique unique où la tradition rencontre l'innovation. Notre restaurant vous propose une cuisine tunisienne d'exception dans un cadre élégant et raffiné.</p>
+            <a href="#reservation" class="btn">RÉSERVER UNE TABLE</a>
+        </div>
+    </section>
+
+    <section class="reservation-section" id="reservation">
+        <div class="container">
+            <h2 class="section-title">RÉSERVATION DE TABLE</h2>
+            <p class="section-subtitle">Réservez votre table en ligne pour une expérience gastronomique inoubliable. Notre équipe s'occupe de tous les détails pour rendre votre visite exceptionnelle.</p>
+            
+            <form class="reservation-form" id="reservationForm">
+                <div class="form-group">
+                    <label for="name">Nom complet *</label>
+                    <input type="text" id="name" class="form-control" placeholder="Votre nom et prénom" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Adresse email *</label>
+                    <input type="email" id="email" class="form-control" placeholder="exemple@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Téléphone *</label>
+                    <input type="tel" id="phone" class="form-control" placeholder="Votre numéro de téléphone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">Date de réservation *</label>
+                    <input type="date" id="date" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="time">Heure *</label>
+                    <select id="time" class="form-control" required>
+                        <option value="">Sélectionnez une heure</option>
+                        <option value="12:00">12:00 - Déjeuner</option>
+                        <option value="13:00">13:00 - Déjeuner</option>
+                        <option value="14:00">14:00 - Déjeuner</option>
+                        <option value="15:00">15:00 - Déjeuner</option>
+                        <option value="19:00">19:00 - Dîner</option>
+                        <option value="20:00">20:00 - Dîner</option>
+                        <option value="21:00">21:00 - Dîner</option>
+                        <option value="22:00">22:00 - Dîner</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="guests">Nombre de personnes *</label>
+                    <select id="guests" class="form-control" required>
+                        <option value="">Sélectionnez</option>
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="3">3 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="5">5 personnes</option>
+                        <option value="6">6 personnes</option>
+                        <option value="7">7 personnes</option>
+                        <option value="8">8 personnes</option>
+                        <option value="9">9 personnes</option>
+                        <option value="10">10 personnes ou plus</option>
+                    </select>
+                </div>
+                
+                <div class="form-group full-width">
+                    <div class="table-selection">
+                        <h3>SÉLECTION DE L'EMPLACEMENT</h3>
+                        
+                        <div class="restaurant-layout">
+                            <div class="restaurant-area">
+                                <h4 class="area-title">SALLE PRINCIPALE</h4>
+                                <div class="tables-container">
+                                    <div class="table-option" data-table="window">
+                                        <div class="table-icon window">
+                                            <i class="fas fa-window-maximize"></i>
+                                            <div class="table-capacity">2-4</div>
+                                        </div>
+                                        <div class="table-label">Vue sur jardin</div>
+                                        <div class="table-desc">Table avec vue panoramique</div>
+                                    </div>
+                                    
+                                    <div class="table-option" data-table="center">
+                                        <div class="table-icon center">
+                                            <i class="fas fa-chair"></i>
+                                            <div class="table-capacity">2-6</div>
+                                        </div>
+                                        <div class="table-label">Salle centrale</div>
+                                        <div class="table-desc">Au cœur de l'ambiance</div>
+                                    </div>
+                                    
+                                    <div class="table-option" data-table="private">
+                                        <div class="table-icon private">
+                                            <i class="fas fa-user-secret"></i>
+                                            <div class="table-capacity">2-4</div>
+                                        </div>
+                                        <div class="table-label">Salon privé</div>
+                                        <div class="table-desc">Espace intimiste</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="restaurant-area">
+                                <h4 class="area-title">ESPACES EXTÉRIEURS</h4>
+                                <div class="tables-container">
+                                    <div class="table-option" data-table="terrace">
+                                        <div class="table-icon terrace">
+                                            <i class="fas fa-umbrella-beach"></i>
+                                            <div class="table-capacity">2-6</div>
+                                        </div>
+                                        <div class="table-label">Terrasse couverte</div>
+                                        <div class="table-desc">Vue sur la ville</div>
+                                    </div>
+                                    
+                                    <div class="table-option" data-table="garden">
+                                        <div class="table-icon window">
+                                            <i class="fas fa-tree"></i>
+                                            <div class="table-capacity">2-8</div>
+                                        </div>
+                                        <div class="table-label">Jardin d'hiver</div>
+                                        <div class="table-desc">Véranda méditerranéenne</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <input type="hidden" id="selectedTable" name="selectedTable" required>
+                    </div>
+                </div>
+                
+                <div class="form-group full-width">
+                    <label for="notes">Demandes particulières</label>
+                    <textarea id="notes" class="form-control" rows="4" placeholder="Allergies, anniversaire, régime alimentaire..."></textarea>
+                </div>
+                
+                <div class="form-group full-width">
+                    <button type="submit" class="btn btn-gold">CONFIRMER LA RÉSERVATION</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">NOTRE CARTA</h2>
+            <p class="section-subtitle">Découvrez notre sélection gastronomique élaborée par nos chefs étoilés.</p>
+            
+            <div class="menu-controls">
+                <button class="menu-category-btn active" data-category="all">TOUTE LA CARTA</button>
+                <button class="menu-category-btn" data-category="food">SPÉCIALITÉS TUNISIENNES</button>
+                <button class="menu-category-btn" data-category="alcohol">VINS & SPIRITUEUX</button>
+                <button class="menu-category-btn" data-category="soft">BOISSONS RAFFINÉES</button>
+            </div>
+            
+            <div class="menu-grid" id="menuGrid">
+                <div class="menu-card food" data-category="food">
+                    <img src="images/couscous.png" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Couscous Royal</h3>
+                        <p class="menu-description">Semoule fine bio, agneau de Kairouan confit, légumes de saison.</p>
+                        <div class="menu-price">24,50 € <span class="food-badge">Signature</span></div>
+                    </div>
+                </div>
+                
+                <div class="menu-card food" data-category="food">
+                    <img src="images/brik.png" alt="Brik à l'oeuf" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Brik de Homard</h3>
+                        <p class="menu-description">Feuille de brick dorée, homard breton, œuf de caille, ciboulette.</p>
+                        <div class="menu-price">18,90 € <span class="food-badge">Création</span></div>
+                    </div>
+                </div>
+                
+                <div class="menu-card food" data-category="food">
+                    <img src="images/tajine.png" alt="Tajine" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Tajine de Poulet</h3>
+                        <p class="menu-description">Poulet fermier aux olives de Tunisie, abricots secs, amandes.</p>
+                        <div class="menu-price">22,90 € <span class="food-badge">Tradition</span></div>
+                    </div>
+                </div>
+                
+                <div class="menu-card alcohol" data-category="alcohol">
+                    <img src="images/cuvée.png" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Cuvée Prestige</h3>
+                        <p class="menu-description">Sélection exceptionnelle des domaines Magon, Thibar et Neferis.</p>
+                        <div class="menu-price">35,00 € <span class="alcohol-badge">Grand Cru</span></div>
+                    </div>
+                </div>
+                
+                <div class="menu-card alcohol" data-category="alcohol">
+                    <img src="images/biere.png" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Bière "Carthage"</h3>
+                        <p class="menu-description">Bière blonde triple houblon, brassée localement.</p>
+                        <div class="menu-price">8,50 € <span class="alcohol-badge">Brasserie</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card soft" data-category="soft">
+                    <img src="images/thé.png" alt="Thé à la menthe" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Thé des Sultans</h3>
+                        <p class="menu-description">Thé vert Gunpowder, menthe fraîche du Cap Bon, pignons de pin.</p>
+                        <div class="menu-price">5,50 € <span class="soft-badge">Tradition</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="soft-section" id="soft">
+        <div class="container">
+            <h2 class="section-title">ESPACE HALEL PRESTIGE</h2>
+            <p class="section-subtitle">Un environnement exclusif dédié à une expérience gastronomique raffinée sans alcool.</p>
+            
+            <div class="menu-grid">
+                <div class="menu-card soft">
+                    <img src="images/Mocktails.png" alt="Mocktails" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Mocktails Signature</h3>
+                        <p class="menu-description">Créations sans alcool de notre mixologiste.</p>
+                        <div class="menu-price">10,90 € <span class="soft-badge">Exclusivité</span></div>
+                    </div>
+                </div>
+                
+                <div class="menu-card soft">
+                    <img src="images/café.png" alt="Café arabe" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Café Royal Tunisien</h3>
+                        <p class="menu-description">Café moulu à l'ancienne, cardamome, eau de rose.</p>
+                        <div class="menu-price">5,00 € <span class="soft-badge">Cérémonie</span></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="halel-cert-container">
+                <div class="certification-badge">
+                    <i class="fas fa-certificate"></i>
+                    <div>
+                        <h4>CERTIFICATION HALEL PRESTIGE</h4>
+                        <p>Viandes 100% halel - Espace dédié</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>LE JASMIN</h3>
+                    <p>Restaurant tunisien gastronomique alliant tradition culinaire et innovation.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>HORAIRES</h3>
+                    <p><i class="fas fa-clock"></i> Lun - Ven: 12h-14h30 / 19h-23h</p>
+                    <p><i class="fas fa-clock"></i> Sam - Dim: 12h-15h / 19h-00h</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>CONTACT</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Avenue Habib Bourguiba, Tunis</p>
+                    <p><i class="fas fa-phone"></i> +216 70 123 456</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 LE JASMIN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <h2>RÉSERVATION CONFIRMÉE</h2>
+            <div id="confirmationMessage"></div>
+            <button class="btn btn-gold" id="modalCloseBtn">RETOUR À L'ACCUEIL</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
